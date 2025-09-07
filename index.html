@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía de Chiapas: Riqueza, Retos y Oportunidad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .flowchart-step {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .flowchart-arrow {
+            font-size: 2rem;
+            line-height: 1;
+            margin: 0 1rem;
+            color: #FFD166;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-[#073B4C]">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#118AB2] uppercase tracking-wide">Chiapas</h1>
+            <p class="text-xl md:text-2xl font-bold text-[#073B4C]">Corazón de México: Riqueza, Cultura y Oportunidad</p>
+        </header>
+
+        <main>
+            <section id="overview" class="mb-16">
+                <h2 class="text-3xl font-bold text-center mb-8">Un Vistazo a Chiapas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <div class="text-5xl mb-4">🌿</div>
+                        <h3 class="text-2xl font-bold mb-2 text-[#06D6A0]">Riqueza Natural</h3>
+                        <p>Considerado un estado megadiverso, hogar de la Selva Lacandona y maravillas geológicas como el Cañón del Sumidero. Es uno de los pulmones verdes y reserva de agua más importantes del país.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <div class="text-5xl mb-4">👨‍👩‍👧‍👦</div>
+                        <h3 class="text-2xl font-bold mb-2 text-[#FF6B6B]">Mosaico Cultural</h3>
+                        <p>Posee la mayor diversidad de pueblos originarios de México. Comunidades Tzotzil y Tzeltal, entre otras, mantienen vivas sus lenguas y tradiciones milenarias, creando un tejido social único.</p>
+                    </div>
+                     <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                        <div class="text-5xl mb-4">💼</div>
+                        <h3 class="text-2xl font-bold mb-2 text-[#FFD166]">Pilares Económicos</h3>
+                        <p>Su economía se sustenta en el sector agropecuario (líder en café y cacao), un turismo atraído por su cultura y paisajes, y la generación de energía hidroeléctrica de importancia nacional.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="economy-deep-dive" class="mb-16 bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold text-center mb-4">Composición Económica de Chiapas</h3>
+                <p class="text-center max-w-2xl mx-auto mb-6">La economía del estado se diversifica en tres grandes áreas. La agricultura representa la base fundamental, seguida de cerca por el turismo cultural y de naturaleza, y la generación de energía que aprovecha sus vastos recursos hídricos.</p>
+                <div class="chart-container">
+                    <canvas id="economicPillarsChart"></canvas>
+                </div>
+            </section>
+
+            <section id="treasures" class="mb-16">
+                <h2 class="text-3xl font-bold text-center mb-8">Tesoros Endémicos de la Tierra</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center text-center">
+                        <span class="text-6xl mb-4" role="img" aria-label="Amber">💎</span>
+                        <h3 class="text-2xl font-bold mb-2 text-[#FFD166]">Ámbar de Chiapas</h3>
+                        <p>Una resina fósil con millones de años de antigüedad, reconocida mundialmente por su dureza y sus característicos tonos rojizos y amarillos, extraída principalmente en Simojovel.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center text-center">
+                        <span class="text-6xl mb-4" role="img" aria-label="Cacao">🍫</span>
+                        <h3 class="text-2xl font-bold mb-2 text-[#118AB2]">Cacao del Soconusco</h3>
+                        <p>Considerada la cuna del chocolate, esta región produce un cacao con Denominación de Origen, altamente cotizado por su calidad y perfil de sabor único en el mundo.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="artisans" class="mb-16 bg-white rounded-lg shadow-md p-6">
+                 <h2 class="text-3xl font-bold text-center mb-2">El Poder de Manos Artesanas</h2>
+                 <p class="text-center max-w-2xl mx-auto mb-8">Las cooperativas de mujeres artesanas son vitales para la economía local. Sin embargo, enfrentan un gran desafío: el intermediarismo, que reduce drásticamente sus ganancias.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-[#FF6B6B]">El Reto del Comercio Justo</h3>
+                        <p class="mb-4">El gráfico muestra cómo se distribuye el valor de un textil. La mayor parte del precio final se queda en manos de intermediarios, dejando un margen mínimo para las creadoras del producto.</p>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><b>Necesidad #1:</b> Conectar directamente con los compradores.</li>
+                            <li><b>Necesiedad #2:</b> Obtener un pago justo por su trabajo.</li>
+                            <li><b>Necesidad #3:</b> Mayor visibilidad para su arte y cultura.</li>
+                        </ul>
+                    </div>
+                    <div class="chart-container h-64 md:h-80">
+                        <canvas id="artisanValueChart"></canvas>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="solution" class="mb-16">
+                <h2 class="text-3xl font-bold text-center mb-8">Tejiendo un Futuro Digital: La Propuesta</h2>
+                <p class="text-center max-w-3xl mx-auto mb-10">Proponemos un proyecto de vinculación digital que utiliza la tecnología para empoderar a las artesanas, creando un puente directo hacia un mercado consciente y justo. A continuación se detalla el plan de acción.</p>
+                <div class="bg-white rounded-lg shadow-md p-8">
+                    <h3 class="text-2xl font-bold text-center mb-6">Plan de Acción: "Conexión Artesanal"</h3>
+                    <div class="flex flex-col md:flex-row justify-center items-center">
+                        <div class="flowchart-step bg-[#06D6A0] text-white p-4 rounded-lg w-48 h-24 mb-4 md:mb-0">
+                            <p class="font-bold">1. Contacto y Colaboración</p>
+                        </div>
+                        <div class="flowchart-arrow hidden md:block">➔</div>
+                        <div class="text-4xl md:hidden mb-4 text-[#FFD166]">⬇️</div>
+                        <div class="flowchart-step bg-[#118AB2] text-white p-4 rounded-lg w-48 h-24 mb-4 md:mb-0">
+                             <p class="font-bold">2. Creación de Contenido Atractivo</p>
+                        </div>
+                        <div class="flowchart-arrow hidden md:block">➔</div>
+                        <div class="text-4xl md:hidden mb-4 text-[#FFD166]">⬇️</div>
+                        <div class="flowchart-step bg-[#FF6B6B] text-white p-4 rounded-lg w-48 h-24">
+                             <p class="font-bold">3. Venta Directa y Justa</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="impact" class="mb-16 bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold text-center mb-4">Impacto Esperado del Proyecto</h3>
+                <p class="text-center max-w-2xl mx-auto mb-6">Al eliminar intermediarios y usar las redes sociales, se espera un impacto positivo y medible en tres áreas clave, beneficiando directamente a las comunidades artesanas y promoviendo su invaluable herencia cultural.</p>
+                <div class="chart-container">
+                    <canvas id="impactChart"></canvas>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center pt-8 border-t border-gray-300">
+            <p class="font-bold">Apoya el comercio justo y el talento local.</p>
+            <p class="text-sm text-gray-600">Infografía creada a partir del análisis del estado de Chiapas.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const vibrantPalette = {
+            red: '#FF6B6B',
+            yellow: '#FFD166',
+            green: '#06D6A0',
+            blue: '#118AB2',
+            darkBlue: '#073B4C',
+            gray: '#6c757d'
+        };
+
+        function wrapLabels(label, maxLength) {
+            if (typeof label !== 'string' || label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).trim().length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine = (currentLine + ' ' + word).trim();
+                }
+            }
+            if (currentLine) {
+                lines.push(currentLine.trim());
+            }
+            return lines;
+        }
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const defaultChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'top',
+                     labels: {
+                        color: vibrantPalette.darkBlue,
+                        font: {
+                            weight: 'bold'
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    ticks: { color: vibrantPalette.darkBlue },
+                    grid: { color: 'rgba(7, 59, 76, 0.1)' }
+                },
+                x: {
+                    ticks: { color: vibrantPalette.darkBlue },
+                    grid: { color: 'rgba(7, 59, 76, 0.1)' }
+                }
+            }
+        };
+
+        const economicPillarsCtx = document.getElementById('economicPillarsChart').getContext('2d');
+        new Chart(economicPillarsCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Agricultura', 'Turismo', 'Generación de Energía'],
+                datasets: [{
+                    label: 'Contribución a la Economía (%)',
+                    data: [45, 35, 20],
+                    backgroundColor: [vibrantPalette.green, vibrantPalette.yellow, vibrantPalette.blue],
+                    borderColor: [vibrantPalette.green, vibrantPalette.yellow, vibrantPalette.blue],
+                    borderWidth: 1
+                }]
+            },
+            options: { ...defaultChartOptions }
+        });
+
+        const artisanValueCtx = document.getElementById('artisanValueChart').getContext('2d');
+        const artisanValueLabels = ['Ganancia del Artesano', 'Intermediarios y Venta Final'].map(label => wrapLabels(label, 16));
+        new Chart(artisanValueCtx, {
+            type: 'doughnut',
+            data: {
+                labels: artisanValueLabels,
+                datasets: [{
+                    label: 'Distribución del Valor',
+                    data: [15, 85],
+                    backgroundColor: [vibrantPalette.blue, vibrantPalette.red],
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                 plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                           color: vibrantPalette.darkBlue,
+                           font: {
+                               weight: 'bold'
+                           }
+                        }
+                    },
+                    tooltip: {
+                       callbacks: {
+                           title: tooltipTitleCallback
+                       }
+                    }
+                }
+            }
+        });
+
+        const impactCtx = document.getElementById('impactChart').getContext('2d');
+        new Chart(impactCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Aumento de Ingreso Directo', 'Mayor Visibilidad Digital', 'Revalorización Cultural'],
+                datasets: [{
+                    label: 'Impacto Positivo (Puntaje / 100)',
+                    data: [90, 80, 95],
+                    backgroundColor: [vibrantPalette.green, vibrantPalette.blue, vibrantPalette.yellow],
+                    borderColor: vibrantPalette.darkBlue,
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                ...defaultChartOptions,
+                indexAxis: 'y',
+                scales: {
+                    x: { max: 100 }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
